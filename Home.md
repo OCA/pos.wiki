@@ -3,6 +3,10 @@
 To avoid to have warnings and errors in Travis log, regarding Javascript lint, you can use
 the OCA Tools pylint-odoo.
 
+## First Time : Install eslint
+
+
+## Run eslint to adapt your code to OCA convention
 ```
 git clone https://github.com/OCA/pylint-odoo
 cd pylint-odoo
